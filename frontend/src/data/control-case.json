@@ -1,0 +1,20 @@
+{
+  "project_name": "Контрольный спринт",
+  "tasks": [
+    { "id": 1, "name": "Сверстать страницу входа", "hours": 8, "required_skills": ["html", "css"] },
+    { "id": 2, "name": "Подготовить компонент таймера", "hours": 12, "required_skills": ["react", "js"] },
+    { "id": 3, "name": "Реализовать API экзаменов", "hours": 16, "required_skills": ["nodejs"] },
+    { "id": 4, "name": "Реализовать API ответов", "hours": 20, "required_skills": ["nodejs"] },
+    { "id": 5, "name": "Разработать модуль оптимизации", "hours": 24, "required_skills": ["python"] },
+    { "id": 6, "name": "Подготовить миграции БД", "hours": 10, "required_skills": ["sql"] },
+    { "id": 7, "name": "Проверить модуль", "hours": 15, "required_skills": ["qa"] },
+    { "id": 8, "name": "Настроить сборку", "hours": 8, "required_skills": ["devops"] }
+  ],
+  "developers": [
+    { "id": 1, "name": "Веб-разработчик", "available_hours": 40, "skills": ["html", "css", "react", "js"] },
+    { "id": 2, "name": "Разработчик API", "available_hours": 40, "skills": ["nodejs", "sql"] },
+    { "id": 3, "name": "Разработчик Python", "available_hours": 40, "skills": ["python", "sql"] },
+    { "id": 4, "name": "Тестировщик", "available_hours": 30, "skills": ["qa", "js"] },
+    { "id": 5, "name": "Инженер сборки", "available_hours": 20, "skills": ["devops", "sql"] }
+  ]
+}
